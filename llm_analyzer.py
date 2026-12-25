@@ -6,7 +6,7 @@ class LLMAnalyzer:
     def __init__(self, api_key: str):
         self.client = Groq(api_key=api_key)
 
-        self.model = "llama-3.1-8b-instant"
+        self.model = "openai/gpt-oss-20b"
 
     def extract_tags(self, user_profile_text: str) -> list:
         """Kullanıcı metnini analiz edip Steam oyun etiketlerini döndürür."""

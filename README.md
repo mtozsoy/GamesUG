@@ -6,7 +6,7 @@ Sıradan filtreleme sistemlerinin aksine GamesUG; Büyük Dil Modelleri (LLM), D
 
 ## ✨ Özellikler
 
-* 🧠 **Akıllı Profil Analizi:** Groq API (LLaMA 3) entegrasyonu sayesinde kullanıcının günlük dilde yazdığı metinleri (örn: *"Takım çalışmasını severim, askeri FPS arıyorum"*) anlar ve standart Steam etiketlerine dönüştürür.
+* 🧠 **Akıllı Profil Analizi:** Groq API (GPT-OSS 20B) entegrasyonu sayesinde kullanıcının günlük dilde yazdığı metinleri (örn: *"Takım çalışmasını severim, askeri FPS arıyorum"*) anlar ve standart Steam etiketlerine dönüştürür.
 * ⚙️ **Hibrit Skorlama Algoritması:** Sadece etiket benzerliğine (*TF-IDF & Cosine Similarity*) bakmakla kalmaz; bu benzerlik skorunu oyunun Steam'deki olumlu inceleme sayısıyla (*Positive Reviews*) çarparak yüksek kaliteli ve popüler AAA yapımları öne çıkarır.
 * 🎲 **Kontrollü Çeşitlilik (Serendipity):** Tavsiye balonuna (filter bubble) sıkışmamak için, en yüksek puanlı 30 oyunluk elit havuzdan her seferinde rastgele 5 farklı oyun çekerek oyuncuya çeşitlilik sunar.
 * 🎨 **Modern ve Dinamik Arayüz:** Streamlit ile tasarlanmış, Steam kapak fotoğraflarını anlık çeken ve doğrudan mağaza linkleri sunan "Gamer" temalı şık arayüz.
@@ -16,7 +16,7 @@ Sıradan filtreleme sistemlerinin aksine GamesUG; Büyük Dil Modelleri (LLM), D
 * **Python 3.x**
 * **Streamlit** (Frontend / Web Arayüzü)
 * **Pandas & Scikit-learn** (Veri Analizi, TF-IDF Vektörizasyonu, Kosinüs Benzerliği)
-* **Groq API / LLaMA 3** (Kullanıcı Metni Analizi ve Etiket Çıkarımı)
+* **Groq API / GPT-OSS 20B** (Kullanıcı Metni Analizi ve Etiket Çıkarımı)
 
 ## 🚀 Kurulum ve Çalıştırma
 
@@ -71,7 +71,7 @@ Unlike standard filtering systems, GamesUG utilizes a **"Hybrid Scoring"** metho
 
 ## ✨ Features
 
-* 🧠 **Smart Profile Analysis:** Powered by the Groq API (LLaMA 3), it understands text written in everyday language (e.g., *"I love teamwork and I'm looking for a military FPS"*) and converts it into standard Steam tags.
+* 🧠 **Smart Profile Analysis:** Powered by the Groq API (GPT-OSS 20B), it understands text written in everyday language (e.g., *"I love teamwork and I'm looking for a military FPS"*) and converts it into standard Steam tags.
 * ⚙️ **Hybrid Scoring Algorithm:** It doesn't just rely on tag similarity (*TF-IDF & Cosine Similarity*). It multiplies this similarity score by the number of *Positive Reviews* on Steam to highlight high-quality and popular AAA titles.
 * 🎲 **Controlled Diversity (Serendipity):** To avoid getting stuck in a filter bubble, it randomly selects 5 games from an elite pool of the top 30 highest-scoring games, offering varied but consistently high-quality recommendations every time.
 * 🎨 **Modern and Dynamic UI:** A sleek, "Gamer" themed interface built with Streamlit that dynamically fetches Steam cover images and provides direct store links.
@@ -81,7 +81,7 @@ Unlike standard filtering systems, GamesUG utilizes a **"Hybrid Scoring"** metho
 * **Python 3.x**
 * **Streamlit** (Frontend / Web UI)
 * **Pandas & Scikit-learn** (Data Analysis, TF-IDF Vectorization, Cosine Similarity)
-* **Groq API / LLaMA 3** (User Text Analysis and Tag Extraction)
+* **Groq API / GPT-OSS 20B** (User Text Analysis and Tag Extraction)
 
 ## 🚀 Installation and Usage
 
